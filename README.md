@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm MD. Sakib 👋
 
-<!--
-**md-sakib-dev/md-sakib-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer at White Services Technology Limited** · Dhaka, Bangladesh
 
-Here are some ideas to get you started:
+I build business software — POS, HRM and recruitment management systems — with ASP.NET Core and SQL Server.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Backend:** ASP.NET Core · C# · Entity Framework Core · LINQ · REST APIs · JWT
+- **Database:** SQL Server
+- **Frontend:** Vue.js · AdminLTE
+- **Tools:** Git
+
+## 💼 What I Build
+
+- 🧾 Point of Sale (POS) systems
+- 👥 HRM systems
+- 📋 Recruitment management systems
+
+## 🎓 Education
+
+BSc in Computer Science & Engineering — UITS (2023)
+
+## 🌐 Connect
+
+- Portfolio: [mahbubalamshakib.vercel.app](https://mahbubalamshakib.vercel.app)
+- LinkedIn: [linkedin.com/in/md-sakib-dev](https://www.linkedin.com/in/md-sakib-dev/)
